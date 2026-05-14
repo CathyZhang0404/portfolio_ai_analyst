@@ -32,7 +32,7 @@ Create an empty repository on GitHub (prefer **Private** for a personal trading
 stack), then:
 
 ```bash
-git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
+git remote add origin https://github.com/CathyZhang0404/YOUR_REPO.git
 git push -u origin main
 ```
 
