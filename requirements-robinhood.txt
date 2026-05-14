@@ -1,0 +1,4 @@
+# Optional dependency for scripts/pull_robinhood.py only.
+# Robinhood has no official API; robin_stocks reverse-engineers their
+# mobile endpoints and can break without notice.
+robin_stocks>=3.0.0

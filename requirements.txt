@@ -1,0 +1,25 @@
+# Core data + math
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Market data (primary)
+yfinance>=0.2.40
+
+# HTTP for cross-source providers (Finnhub, SEC EDGAR, Stooq, Polygon, Alpha Vantage)
+requests>=2.31.0
+
+# Optional: load environment from a .env file
+python-dotenv>=1.0.0
+
+# Streamlit app
+streamlit>=1.32.0
+
+# Plotting (optional, used in the Streamlit app + notebooks)
+plotly>=5.20.0
+
+# Notebook support
+jupyter>=1.0.0
+ipykernel>=6.29.0
+
+# Dev utilities
+python-dateutil>=2.9.0

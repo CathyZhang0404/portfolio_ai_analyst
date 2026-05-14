@@ -1,0 +1,50 @@
+# Real / private portfolio data — never commit
+data/robinhood_snapshot.json
+data/account_summary.json
+data/my_*.csv
+data/my_*.bak.*.csv
+data/private_*.csv
+data/real_*.csv
+*.statement.pdf
+
+# Robinhood / broker session artifacts (if any tool writes them locally)
+.tokens/
+*.token
+robinhood_session*
+
+# API keys / secrets — never commit
+.env
+.env.local
+.env.*.local
+credentials.json
+secrets/
+
+# Local caches that may embed identifiers
+data/.cache/
+
+# Generated reports may contain real holdings
+reports/portfolio_report_*.md
+reports/tickers_*/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
